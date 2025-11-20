@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Commerce Analytics</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5-10-5-10 5zM12 14.47l-8-4L12 6.47l8 4-8 4z"
+            />
+          </svg>
+        </div>
+        <h1 class="brand-title">Commerce Analytics</h1>
+      </div>
+
+      <div class="topbar-right">
+        <nav class="topnav" aria-label="Primary">
+          <a href="#" class="topnav-link">Dashboard</a>
+          <a href="#" class="topnav-link">Reports</a>
+          <a href="#" class="topnav-link">Customers</a>
+          <a href="#" class="topnav-link is-current">Marketing</a>
+          <a href="#" class="topnav-link">Discounts</a>
+          <a href="#" class="topnav-link">Apps</a>
+        </nav>
+
+        <div class="top-actions">
+          <button class="icon-btn" aria-label="Help">
+            <span class="material-symbols-outlined">help</span>
+          </button>
+          <div class="avatar" title="Profile"></div>
+        </div>
+      </div>
+    </div>
+
+    <main class="main">
+      <div class="container">
+        <section class="page-header">
+          <h2>Abandoned Carts</h2>
+          <p class="muted">
+            Track and manage abandoned carts to recover potential sales.
+          </p>
+        </section>
+
+        <section class="toolbar">
+          <div class="search">
+            <span
+              class="material-symbols-outlined search-icon"
+              aria-hidden="true"
+              >search</span
+            >
+            <input
+              type="search"
+              class="search-input"
+              placeholder="Search by customer name or email"
+              aria-label="Search abandoned carts"
+            />
+          </div>
+
+          <div class="btn-group">
+            <button class="btn surface">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >filter_list</span
+              >
+              <span>Filter</span>
+            </button>
+            <button class="btn surface">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >swap_vert</span
+              >
+              <span>Sort</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="table-wrap">
+          <table class="table" role="table" aria-label="Abandoned carts">
+            <thead class="thead">
+              <tr>
+                <th scope="col">Customer Name</th>
+                <th scope="col">Products in Cart</th>
+                <th scope="col">Recovery Email</th>
+                <th scope="col">Abandoned Cart Value</th>
+                <th scope="col">Date Abandoned</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody class="tbody">
+              <tr>
+                <td data-label="Customer Name">Sophia Clark</td>
+                <td data-label="Products in Cart">2</td>
+                <td data-label="Recovery Email">
+                  <span class="pill pill-success">Sent</span>
+                </td>
+                <td data-label="Abandoned Cart Value">$75.00</td>
+                <td data-label="Date Abandoned">2024-01-15</td>
+                <td data-label="Actions">
+                  <a href="#" class="link">Send Email</a>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Customer Name">Ethan Miller</td>
+                <td data-label="Products in Cart">1</td>
+                <td data-label="Recovery Email">
+                  <span class="pill pill-danger">Not Sent</span>
+                </td>
+                <td data-label="Abandoned Cart Value">$45.00</td>
+                <td data-label="Date Abandoned">2024-01-16</td>
+                <td data-label="Actions">
+                  <a href="#" class="link">Send Email</a>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Customer Name">Olivia Davis</td>
+                <td data-label="Products in Cart">3</td>
+                <td data-label="Recovery Email">
+                  <span class="pill pill-success">Sent</span>
+                </td>
+                <td data-label="Abandoned Cart Value">$120.00</td>
+                <td data-label="Date Abandoned">2024-01-17</td>
+                <td data-label="Actions">
+                  <a href="#" class="link">Send Email</a>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Customer Name">Liam Wilson</td>
+                <td data-label="Products in Cart">2</td>
+                <td data-label="Recovery Email">
+                  <span class="pill pill-success">Sent</span>
+                </td>
+                <td data-label="Abandoned Cart Value">$90.00</td>
+                <td data-label="Date Abandoned">2024-01-18</td>
+                <td data-label="Actions">
+                  <a href="#" class="link">Send Email</a>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Customer Name">Ava Taylor</td>
+                <td data-label="Products in Cart">1</td>
+                <td data-label="Recovery Email">
+                  <span class="pill pill-danger">Not Sent</span>
+                </td>
+                <td data-label="Abandoned Cart Value">$30.00</td>
+                <td data-label="Date Abandoned">2024-01-19</td>
+                <td data-label="Actions">
+                  <a href="#" class="link">Send Email</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
